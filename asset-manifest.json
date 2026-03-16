@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/weatherApi/static/css/main.413a5248.css",
-    "main.js": "/weatherApi/static/js/main.9978933e.js",
+    "main.js": "/weatherApi/static/js/main.af2d7623.js",
     "static/media/cloudyjpg.jpg": "/weatherApi/static/media/cloudyjpg.18de2ddb750b62dc35dd.jpg",
     "static/media/clear.jpg": "/weatherApi/static/media/clear.7b84c7cd16bd94af6319.jpg",
     "static/media/rainy.png": "/weatherApi/static/media/rainy.45c3a8a0a8b3b3ba6feb.png",
@@ -9,10 +9,10 @@
     "static/media/overcast.png": "/weatherApi/static/media/overcast.4c65e49b5c270b891d8e.png",
     "index.html": "/weatherApi/index.html",
     "main.413a5248.css.map": "/weatherApi/static/css/main.413a5248.css.map",
-    "main.9978933e.js.map": "/weatherApi/static/js/main.9978933e.js.map"
+    "main.af2d7623.js.map": "/weatherApi/static/js/main.af2d7623.js.map"
   },
   "entrypoints": [
     "static/css/main.413a5248.css",
-    "static/js/main.9978933e.js"
+    "static/js/main.af2d7623.js"
   ]
 }
